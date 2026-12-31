@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{TUTORIAL_TITLE}}</title>
+<style>
+  :root{
+    --bg:#12151a; --card:#1b2029; --card2:#222834; --line:#2e3644;
+    --text:#e8eaf0; --muted:#9aa4b2; --accent:#ff9f0a; --accent2:#ffd60a;
+    --red:#ff453a; --green:#30d158; --blue:#0a84ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:"PingFang SC","Microsoft YaHei",-apple-system,sans-serif;line-height:1.75}
+  .wrap{max-width:none;margin:0 auto;padding:32px 20px 80px}
+  header{padding:36px 0 8px}
+  h1{font-size:30px;margin:0 0 10px}
+  .meta{color:var(--muted);font-size:14px}
+  .meta b{color:var(--accent)}
+  h2{font-size:24px;margin:0;padding:8px 0;border-bottom:2px solid var(--line)}
+  section{margin-top:48px}
+  figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  figcaption{padding:12px 18px;font-weight:700;font-size:16px;background:var(--card2);
+    border-bottom:1px solid var(--line)}
+  figcaption .tag{display:inline-block;background:var(--accent);color:#000;border-radius:6px;
+    padding:1px 10px;font-size:13px;margin-right:10px;vertical-align:2px}
+  img.shot{width:100%;display:block;cursor:zoom-in}
+  a.zoom:hover img.shot{filter:brightness(1.06)}
+  .legend{padding:12px 18px 16px;font-size:15px}
+  .legend ul{list-style:none;margin:0;padding:0}
+  .legend li{margin:6px 0}
+  .legend .n{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--accent2);
+    color:#000;font-weight:800;font-size:13px;align-items:center;justify-content:center;margin-right:8px}
+  .tip{background:#152a1c;border:1px solid #1f4d31;border-left:5px solid var(--green);
+    border-radius:10px;padding:12px 16px;margin:14px 0}
+  .warn{background:#2e1717;border:1px solid #5a2a2a;border-left:5px solid var(--red);
+    border-radius:10px;padding:12px 16px;margin:14px 0}
+  .note{background:#14202e;border:1px solid #24405c;border-left:5px solid var(--blue);
+    border-radius:10px;padding:12px 16px;margin:14px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;background:var(--card)}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:var(--card2);color:var(--accent2);white-space:nowrap}
+  td b{color:var(--red)}
+  .kbd{background:#000;border:1px solid var(--line);border-bottom-width:2.5px;border-radius:6px;
+    padding:1px 7px;font-family:Menlo,monospace;font-size:13px}
+  .toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 22px;margin-top:20px}
+  .toc a{color:var(--text);text-decoration:none}
+  .toc a:hover{color:var(--accent)}
+  ol.steps{padding-left:0;list-style:none;counter-reset:s}
+  ol.steps li{counter-increment:s;position:relative;padding:10px 0 10px 46px;border-bottom:1px dashed var(--line)}
+  ol.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:30px;height:30px;
+    background:var(--accent);color:#000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800}
+  footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>{{TUTORIAL_TITLE}}</h1>
+  <div class="meta">环境：<b>FreeCAD 26.3.0 · macOS</b>（所有截图均为真实运行 FreeCAD 截取，⭕红圈+黄色数字 = 点哪里 / 看哪里）</div>
+  <div class="toc">
+    <b>目录</b>
+    <ol>
+      {{TOC_ITEMS}}
+    </ol>
+  </div>
+</header>
+
+<!-- 每个步骤一个 section + figure 模板：
+<section id="s1">
+  <h2>① 标题</h2>
+  <figure>
+    <figcaption><span class="tag">截图 1</span>图说明</figcaption>
+    <a class="zoom" href="{{DATA_URI}}" target="_blank"><img class="shot" src="{{DATA_URI}}" alt=""></a>
+    <div class="legend"><ul>
+      <li><span class="n">1</span>徽章 1 的解释（点哪里）</li>
+    </ul></div>
+  </figure>
+  <div class="tip">✅ 要点</div>
+  <div class="warn">⚠️ 坑</div>
+</section>
+-->
+
+<footer>
+  本教程由 AI 驱动真实 FreeCAD 自动操作并截图生成 · 开源地址见仓库 README
+</footer>
+
+</div>
+</body>
+</html>
